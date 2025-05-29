@@ -16,6 +16,7 @@ cd timer-shutdown-app
 
 Run the following command to install all required dependencies and create the node_modules folder:
 
+npm init -y (Clone in new folder first time)
 npm install
 
 This will download and install all the packages the app needs.
