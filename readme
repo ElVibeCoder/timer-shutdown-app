@@ -1,1 +1,13 @@
-aaaa
+# Timer Shutdown App
+
+Aplicación para programar el apagado automático del PC con una interfaz moderna, usando Electron y Express.
+
+---
+
+## Instalación
+
+### 1. Clonar el repositorio
+
+```bash
+git clone https://github.com/Hakired/timer-shutdown-app.git
+cd timer-shutdown-app
