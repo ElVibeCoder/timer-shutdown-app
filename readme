@@ -11,3 +11,11 @@ An application to schedule automatic PC shutdown with a modern interface, built 
 ```bash
 git clone https://github.com/Hakired/timer-shutdown-app.git
 cd timer-shutdown-app
+
+## 2. Install dependencies
+
+Run the following command to install all required dependencies and create the node_modules folder:
+
+npm install
+
+This will download and install all the packages the app needs.
