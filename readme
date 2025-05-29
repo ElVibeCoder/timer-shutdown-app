@@ -1,12 +1,12 @@
 # Timer Shutdown App
 
-Aplicación para programar el apagado automático del PC con una interfaz moderna, usando Electron y Express.
+An application to schedule automatic PC shutdown with a modern interface, built with Electron and Express.
 
 ---
 
-## Instalación
+## Installation
 
-### 1. Clonar el repositorio
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/Hakired/timer-shutdown-app.git
